@@ -1,0 +1,27 @@
+.hero{
+ display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    height: 90vh;
+    color: white;
+    background:url("assets/usa.jpeg") ;
+}
+   h2{
+    text-align: center;
+   }
+   .liste1{
+      display: flex;
+      justify-content: space-between;
+
+   }
+   img{
+      height: 300px;
+      width: 100%;
+
+   }
+    .text{
+      width: 100%;
+    }
